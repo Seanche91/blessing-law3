@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>공지사항 - 법무법인 블레싱</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>법무법인 블레싱</h1>
+    <p>공지사항</p>
+  </header>
+  <nav>
+    <a href="index.html">홈</a>
+    <a href="about.html">소개</a>
+    <a href="practice.html">전문 분야</a>
+    <a href="blog.html">블로그</a>
+    <a href="contact.html">연락처</a>
+  </nav>
+  <section>
+    <h2>최근 공지</h2>
+    <ul>
+      <li><strong>2025.09.30</strong> – 홈페이지 오픈 안내</li>
+      <li><strong>2025.10.05</strong> – 추석 연휴 휴무일 공지</li>
+      <li><strong>2025.11.01</strong> – 컴플라이언스 세미나 개최 예정</li>
+    </ul>
+  </section>
+  <footer>
+    &copy; 2025 법무법인 블레싱
+  </footer>
+</body>
+</html>
